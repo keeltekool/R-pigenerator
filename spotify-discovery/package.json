@@ -1,0 +1,14 @@
+{
+  "name": "spotify-genre-browser",
+  "version": "1.0.0",
+  "description": "Hierarchical music genre browser with Spotify integration",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "serve": "npx serve -p 3000"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
